@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisah Ikromwalidaini — Berjuang, Bertumbuh, Bermimpi</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Georgia', 'Times New Roman', serif; }
+        body {
+            background: linear-gradient(180deg, #fefcf8, #f9f4eb);
+            color: #2c2c2c;
+            line-height: 1.9;
+            padding-bottom: 60px;
+        }
+        header {
+            background: linear-gradient(135deg, #5d4037, #8d6e63);
+            color: #fff;
+            padding: 50px 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #d4a574, #bc8f5f, #d4a574);
+        }
+        header h1 {
+            font-size: 1.9rem;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 30px 25px;
+        }
+        .chapter {
+            background: #fff;
+            border-radius: 16px;
+            padding: 35px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(93, 64, 55, 0.08);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .chapter.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .chapter:hover {
+            box-shadow: 0 8px 30px rgba(93, 64, 55, 0.12);
+            transition: all 0.4s ease;
+        }
+        .chapter h2 {
+            color: #5d4037;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e8dfd5;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .chapter p {
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+            text-align: justify;
+            color: #3a3a3a;
+            transition: color 0.3s ease;
+            text-indent: 2em;
+        }
+        .chapter p:first-of-type::first-letter {
+            font-size: 3.2rem;
+            font-weight: bold;
+            color: #8d6e63;
+            float: left;
+            line-height: 1;
+            margin: 0 8px 0 0;
+            font-family: Georgia, serif;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #f3e5d5, #f3e5d5);
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .quote-box {
+            background: #f9f4eb;
+            border-left: 4px solid #8d6e63;
+            padding: 20px 25px;
+            margin: 25px 0;
+            border-radius: 0 10px 10px 0;
+            font-style: italic;
+            color: #5d4037;
+            transition: transform 0.3s ease;
+        }
+        .quote-box:hover {
+            transform: translateX(5px);
+        }
+        .footer {
+            text-align: center;
+            padding: 40px 25px;
+            margin-top: 30px;
+        }
+        .signature {
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 1px dashed #d1c7b8;
+            color: #6b5b4f;
+        }
+        .signature p {
+            margin-bottom: 8px;
+        }
+        .signature .name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #5d4037;
+            margin-top: 10px;
+        }
+        .heart {
+            color: #e57373;
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #8d6e63, #d4a574);
+            width: 0%;
+            z-index: 100;
+            transition: width 0.1s ease;
+        }
+    </style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header>
+    <h1>📖 Kisah Ikromwalidaini</h1>
+    <p>Berjuang • Bertumbuh • Bermimpi</p>
+</header>
+
+<div class="container">
+
+    <div class="chapter">
+        <h2>🌱 Awal Perjalanan</h2>
+        <p>Aku terlahir dari keluarga miskin yang hidupnya jauh dari kata sederhana. Biarpun begitu, dulu ayahku adalah seorang ayah yang sangat baik dan bertanggung jawab kepada kami semua. Aku lahir dan dibesarkan di kota Jakarta, di lingkungan yang sangat padat penduduknya. Aku tidak pernah berpikir, saat dewasa nanti, aku mau menjadi apa. Karena melihat dari segi keterampilan, aku hanyalah laki-laki biasa yang pemalu dan pendiam.</p>
+        <p>Waktu kecil, aku sering duduk di pinggir jendela, menatap keramaian Jakarta yang tak pernah tidur. Suara klakson, deru kendaraan, dan riuh rendah orang berlalu-lalang — semuanya terasa begitu asing bagiku. Aku lebih suka menyendiri, menyimpan pikiran dalam diam. Banyak orang melihatku sebagai anak yang tak menonjol, tak punya keahlian istimewa, hanya satu dari sekian banyak orang yang berusaha bertahan hidup.</p>
+        
+        <div class="quote-box">
+            "Nak, kita mungkin tidak punya harta, tapi kita punya hati yang jujur dan tangan yang mau bekerja."<br>
+            — <em>Ayahku</em>
+        </div>
+    </div>
+
+    <div class="chapter">
+        <h2>🚶 Perjalanan Menemukan Jalan</h2>
+        <p>Saat usia mulai tumbuh, kehidupan membawa kami meninggalkan hiruk-pikuk Jakarta. Kami berpindah ke daerah Tegal — tempat yang lebih tenang, di mana udara terasa lebih segar dan langit terlihat lebih luas. Di sana, aku mulai belajar mengenal diri sendiri. Meski pemalu, aku punya keinginan besar untuk berubah. Aku melihat orang-orang di sekitarku berjuang, dan di dalam hatiku tumbuh tekad: <span class="highlight">aku juga ingin berguna, aku juga ingin memberi manfaat.</span></p>
+        <p>Lulusan SMA, di usia yang kini tak lagi muda, banyak orang mungkin berpikir sudah terlambat untuk memulai sesuatu yang baru. Tapi justru di sanalah keberanianku diuji. Aku tak punya gelar tinggi, tak punya guru yang mahal, tak punya fasilitas yang lengkap. Yang aku punya hanya tekad dan semangat yang tak pernah padam.</p>
+    </div>
+
+    <div class="chapter">
+        <h2>💻 Dunia Baru di Balik Layar</h2>
+        <p>Suatu hari, aku mengenal dunia yang baru — dunia digital, dunia kode, dunia website. Awalnya semuanya terasa asing dan membingungkan. Huruf-huruf di layar terlihat rumit, seperti bahasa yang tak dimengerti siapa pun. Tapi aku tak menyerah. Setiap malam, aku duduk dan belajar sendiri. Mencoba, gagal, mencoba lagi. Tak ada yang mengajari, tak ada yang membimbing — aku melakukannya karena ingin membuktikan bahwa orang biasa pun bisa menciptakan sesuatu yang luar biasa.</p>
+        <p>Orang lain mungkin melihatnya sebagai barisan kode. Tapi bagiku, itu adalah jendela menuju masa depan. Di sana, rasa maluku perlahan hilang. Di balik layar, aku merasa bisa berbicara, bisa menciptakan, bisa berguna bagi orang lain. Setiap website yang kubuat adalah bukti bahwa meski aku berasal dari keluarga sederhana, meski aku pernah merasa tak punya bakat — <span class="highlight">aku tetap bisa menghasilkan karya yang membanggakan.</span></p>
+    </div>
+
+    <div class="chapter">
+        <h2>✨ Siapa Aku Hari Ini</h2>
+        <p>Kini, aku berdiri di sini sebagai <strong>ikromwalidaini</strong>. Bukan orang kaya, bukan orang hebat di mata dunia, tapi seorang yang tak pernah menyerah pada keadaan. Aku belajar, aku bekerja, aku melayani orang lain dengan jujur dan amanah. Cita-citaku sederhana: ingin hidup mandiri, membantu keluargaku, dan membuktikan bahwa latar belakang tak bisa menentukan masa depan seseorang.</p>
+        <p>Aku tahu jalan di depan masih panjang. Tapi aku tak takut. Karena aku sudah belajar bahwa keberanian bukan berarti tidak takut — melainkan tetap melangkah meski hati gemetar. Dan di setiap langkahku, aku selalu ingat: <span class="highlight">mulai dari yang kecil, lakukan dengan tulus, dan jangan pernah menyerah.</span></p>
+    </div>
+
+    <div class="footer">
+        <p>Itulah aku — sederhana, biasa saja, tapi punya mimpi yang tak biasa.</p>
+        <div class="signature">
+            <p>Ditulis dengan sepenuh hati</p>
+            <p class="name">ikromwalidaini</p>
+            <p>Berjuang dengan tulus, bermimpi tanpa batas <span class="heart">❤️</span></p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    // Efek muncul perlahan saat di-scroll
+    const chapters = document.querySelectorAll('.chapter');
+    const progressBar = document.getElementById('progressBar');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1 });
+    
+    chapters.forEach(chapter => observer.observe(chapter));
+    
+    // Progress bar membaca
+    window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const scrollPercent = (scrollTop / docHeight) * 100;
+        progressBar.style.width = scrollPercent + '%';
+    });
+</script>
+
+</body>
+</html>
